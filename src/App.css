@@ -1,0 +1,36 @@
+/* Landing page */
+/* Background image with a dark overlay so the text stays readable */
+.landing {
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 2rem clamp(1.25rem, 7vw, 7rem);
+  background:
+    linear-gradient(90deg, rgb(10 32 23 / 0.88), rgb(10 32 23 / 0.35)),
+    var(--leaf-900) url('./assets/background.jpg') center / cover;
+  color: #fff;
+}
+
+.landing-content {
+  max-width: 38rem;
+}
+
+.landing h1 {
+  font-size: clamp(2.75rem, 8vw, 5rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+
+.about {
+  margin: 1.5rem 0 2rem;
+  font-size: 1.125rem;
+}
+
+@media (max-width: 800px) {
+  .landing {
+    background-image:
+      linear-gradient(rgb(10 32 23 / 0.75), rgb(10 32 23 / 0.75)),
+      url('./assets/background.jpg');
+  }
+}
